@@ -1,4 +1,6 @@
-﻿namespace Guignolee.ViewModels.Pages
+﻿using Guignolee.Views;
+
+namespace Guignolee.ViewModels.Pages
 {
     public class ModifierDonViewModel : BaseViewModel
     {

@@ -127,6 +127,7 @@ namespace Guignolee.ViewModels.Pages
             else
             {
                 Don donModifie = new Don(donModifieVM.Donateur, donModifieVM.Contenu, donModifieVM.Quantite, donModifieVM.EstPerissable);
+                donModifie.Id = donModifieVM.Id;
                 _donDataProvider.ModifierDon(donModifie);
                 RaisePropertyChanged();
                 ChargerDonnees();

@@ -13,7 +13,7 @@ namespace Guignolee.Data
         /// Liste statique des dons pour la persistance entre les pages.
         /// </summary>
         private static List<Don>? _dons;
-        private static int _prochainId = 1;
+        private static int _prochainId = 0;
 
         public void AjouterDon(Don don)
         {
